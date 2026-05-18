@@ -189,7 +189,7 @@ function renderPopup(data, x, y) {
     const txt = inp.value.trim();
     if (!txt) return;
     
-    if (list.innerText.includes('No notes')) list.innerHTML = '';
+    if (list.querySelector('li[style]')) list.innerHTML = '';
     const li = document.createElement('li');
     li.className = 'my-note';
     li.textContent = txt;

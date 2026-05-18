@@ -138,7 +138,7 @@ async function handleUpdateNote(wordKey, note) {
     const record = await db.words.get(wordKey);
     if (record) {
       if (!record.customEx) record.customEx = [];
-      record.customEx = [note];
+      record.customEx.push(note);
       await db.words.put(record);
       return { success: true };
     }
